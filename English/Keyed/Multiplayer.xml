@@ -119,10 +119,10 @@
   <MpAppendNameToAutosave>Append Name to Autosave</MpAppendNameToAutosave>
   <MpShowModCompat>Show crowd-sourced compat info</MpShowModCompat>
   <MpShowModCompatDesc>Enables downloading and displaying of crowd-sourced mod compatibility info.</MpShowModCompatDesc>
-  <MpEnablePingsSetting>Enable location pings</MpEnablePingsSetting>
-  <MpPingLocButtonSetting>Ping location button</MpPingLocButtonSetting>
-  <MpJumpToPingButtonSetting>Jump to ping button</MpJumpToPingButtonSetting>
-  <MpEnableCrossPlanetLayerPings>Enable pings across planet layers</MpEnableCrossPlanetLayerPings>
+  <MpEnablePingsSetting>Enable Location Pings</MpEnablePingsSetting>
+  <MpPingLocButtonSetting>Ping Location Button</MpPingLocButtonSetting>
+  <MpJumpToPingButtonSetting>Jump to Ping Button</MpJumpToPingButtonSetting>
+  <MpEnableCrossPlanetLayerPings>Enable Pings Across Planet Layers</MpEnableCrossPlanetLayerPings>
   <MpEnableCrossPlanetLayerPingsDesc>Enables displaying pings from planet layers under the current one.\n\nThis may be inaccurate with certain mods, and if you encounter issues with pings displayed in wrong places - please disable this option.</MpEnableCrossPlanetLayerPingsDesc>
   <MpShowMainMenuAnimation>Show Main Menu Animation</MpShowMainMenuAnimation>
   <MpPlayerCursorTransparency>Transparent Player Cursors</MpPlayerCursorTransparency>
@@ -130,8 +130,8 @@
   <MpSettingsPageColor>Player Colors</MpSettingsPageColor>
   <MpSettingsPageColorDesc>Select what colors player get when they connect to a game you host. Affects, for example, player cursors.</MpSettingsPageColorDesc>
   <MpResetColors>Reset the colors</MpResetColors>
-  <MpHideOtherPlayersInColonistBar>Hide other players in Colonist Bar</MpHideOtherPlayersInColonistBar>
-  <MpGenerateDebugFile>Generate debug info</MpGenerateDebugFile>
+  <MpHideOtherPlayersInColonistBar>Hide Other Players in Colonist Bar</MpHideOtherPlayersInColonistBar>
+  <MpGenerateDebugFile>Generate Debug Info</MpGenerateDebugFile>
 
   <!-- Ping alert -->
   <MpAlertPing>Multiplayer ping</MpAlertPing>
