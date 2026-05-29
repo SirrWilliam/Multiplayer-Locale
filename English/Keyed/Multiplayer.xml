@@ -103,6 +103,9 @@
   <MpGameSaveFailed>Failed to save the game. See the log for more info.</MpGameSaveFailed>
 
   <!-- Settings -->
+  <MpSettingOff>ON</MpSettingOff>
+  <MpSettingOn>OFF</MpSettingOn>
+  <MpSettingLocked>This setting is locked.</MpSettingLocked>
   <MpUsernameSetting>Username</MpUsernameSetting>
   <MpShowPlayerCursors>Show Player Cursors</MpShowPlayerCursors>
   <MpAutoAcceptSteam>Auto-Accept Steam</MpAutoAcceptSteam>
