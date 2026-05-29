@@ -104,15 +104,16 @@
 
   <!-- Settings -->
   <MpUsernameSetting>Username</MpUsernameSetting>
-  <MpShowPlayerCursors>Show player cursors</MpShowPlayerCursors>
-  <MpAutoAcceptSteam>Auto-accept Steam</MpAutoAcceptSteam>
+  <MpShowPlayerCursors>Show Player Cursors</MpShowPlayerCursors>
+  <MpAutoAcceptSteam>Auto-Accept Steam</MpAutoAcceptSteam>
   <MpAutoAcceptSteamDesc>Automatically accept any incoming Steam connection requests.</MpAutoAcceptSteamDesc>
-  <MpTransparentChat>Transparent chat</MpTransparentChat>
-  <MpAutosaveSlots>Autosave slots</MpAutosaveSlots>
+  <MpTransparentChat>Transparent Chat</MpTransparentChat>
+  <MpTransparentChatDesc>When ON, the chat window background becomes transparent, letting you see the game world behind it.</MpTransparentChatDesc>
+  <MpAutosaveSlots>Autosave Slots</MpAutosaveSlots>
   <MpAutosaveSlotsDesc>How many autosave files to keep.</MpAutosaveSlotsDesc>
-  <MpAggressiveTicking>Aggressive ticking</MpAggressiveTicking>
+  <MpAggressiveTicking>Aggressive Ticking</MpAggressiveTicking>
   <MpAggressiveTickingDesc>Always try to automatically catch up with the server at the cost of FPS.</MpAggressiveTickingDesc>
-  <MpAppendNameToAutosave>Append name to autosave</MpAppendNameToAutosave>
+  <MpAppendNameToAutosave>Append Name to Autosave</MpAppendNameToAutosave>
   <MpShowModCompat>Show crowd-sourced compat info</MpShowModCompat>
   <MpShowModCompatDesc>Enables downloading and displaying of crowd-sourced mod compatibility info.</MpShowModCompatDesc>
   <MpEnablePingsSetting>Enable location pings</MpEnablePingsSetting>
@@ -120,10 +121,10 @@
   <MpJumpToPingButtonSetting>Jump to ping button</MpJumpToPingButtonSetting>
   <MpEnableCrossPlanetLayerPings>Enable pings across planet layers</MpEnableCrossPlanetLayerPings>
   <MpEnableCrossPlanetLayerPingsDesc>Enables displaying pings from planet layers under the current one.\n\nThis may be inaccurate with certain mods, and if you encounter issues with pings displayed in wrong places - please disable this option.</MpEnableCrossPlanetLayerPingsDesc>
-  <MpShowMainMenuAnimation>Show main menu animation</MpShowMainMenuAnimation>
-  <MpPlayerCursorTransparency>Transparent player cursors</MpPlayerCursorTransparency>
-  <MpSettingsPageGeneral>General settings</MpSettingsPageGeneral>
-  <MpSettingsPageColor>Player colors</MpSettingsPageColor>
+  <MpShowMainMenuAnimation>Show Main Menu Animation</MpShowMainMenuAnimation>
+  <MpPlayerCursorTransparency>Transparent Player Cursors</MpPlayerCursorTransparency>
+  <MpSettingsPageGeneral>General Settings</MpSettingsPageGeneral>
+  <MpSettingsPageColor>Player Colors</MpSettingsPageColor>
   <MpSettingsPageColorDesc>Select what colors player get when they connect to a game you host. Affects, for example, player cursors.</MpSettingsPageColorDesc>
   <MpResetColors>Reset the colors</MpResetColors>
   <MpHideOtherPlayersInColonistBar>Hide other players in Colonist Bar</MpHideOtherPlayersInColonistBar>
