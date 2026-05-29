@@ -117,7 +117,7 @@
   <MpAggressiveTicking>Aggressive Ticking</MpAggressiveTicking>
   <MpAggressiveTickingDesc>Always try to automatically catch up with the server at the cost of FPS.</MpAggressiveTickingDesc>
   <MpAppendNameToAutosave>Append Name to Autosave</MpAppendNameToAutosave>
-  <MpShowModCompat>Show crowd-sourced compat info</MpShowModCompat>
+  <MpShowModCompat>Show Crowd-Sourced Compat Info</MpShowModCompat>
   <MpShowModCompatDesc>Enables downloading and displaying of crowd-sourced mod compatibility info.</MpShowModCompatDesc>
   <MpEnablePingsSetting>Enable Location Pings</MpEnablePingsSetting>
   <MpPingLocButtonSetting>Ping Location Button</MpPingLocButtonSetting>
